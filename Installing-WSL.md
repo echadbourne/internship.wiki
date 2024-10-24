@@ -7,6 +7,8 @@ After that I could successfully install kali with `wsl --install -d kali-linux`
 I then linked my windows downloads folder with ~/downloads, so anything I download to the computer can be accessed from there
  - `ln -s /mnt/c/Users/<windows_username>/Downloads ~/downloads`
 
+![image](https://github.com/user-attachments/assets/2c9e4926-c4f1-475f-9077-2320ae1524bf)
+
 Sources
  - https://learn.microsoft.com/en-us/windows/wsl/install-manual
  - https://documentation.ubuntu.com/wsl/en/latest/guides/install-ubuntu-wsl2/
