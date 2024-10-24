@@ -1,0 +1,10 @@
+WSL gave me some problems, here's how I did it:
+
+Turns out you have to run `wsl.exe -update` from a non-privileged powershell instance and then allow it to make changes. 
+
+After that I could successfully install kali with `wsl --install -d kali-linux`
+
+Sources
+ - https://learn.microsoft.com/en-us/windows/wsl/install-manual
+ - https://documentation.ubuntu.com/wsl/en/latest/guides/install-ubuntu-wsl2/
+ - https://github.com/microsoft/WSL/issues/10179
