@@ -4,6 +4,9 @@ Turns out you have to run `wsl.exe -update` from a non-privileged powershell ins
 
 After that I could successfully install kali with `wsl --install -d kali-linux`
 
+I then linked my windows downloads folder with ~/downloads, so anything I download to the computer can be accessed from there
+ - `ln -s /mnt/c/Users/<windows_username>/Downloads ~/downloads`
+
 Sources
  - https://learn.microsoft.com/en-us/windows/wsl/install-manual
  - https://documentation.ubuntu.com/wsl/en/latest/guides/install-ubuntu-wsl2/
