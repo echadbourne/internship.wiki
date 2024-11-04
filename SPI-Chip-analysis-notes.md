@@ -11,7 +11,26 @@ Commands on a chip:
 
 ## SPI Commands
 
+Start logic capture first:
+ - Open up tool for "logic" (looks like a rainbow microchip)
+
 `spidetect` - Do this first to see how fast it is
 
 `spiread -l [length in bytes] -o [name, default output.bin]`
  - Don't play with the speed, the default is fine
+
+## Debugging
+
+Using a logic analyzer (wireshark but for voltage)
+
+ - Chipselect (CS) should be brought low first
+ - Clock - a way for the pi to know the right speed for pulling the data from the chip
+   - Will always be up and down
+   - Only interprets data while clock is high 
+   - There are some cases while data should be interpreted while clock is low, this will be on the data sheet, search for CPOL to check for this
+
+### Logic
+
+ - You can use this tool to reverse engineer the pinout
+ - Default speed to 4 (for the crappy little ones)
+ - If your doing a larger logic capture turn up the memory buffer size and timer
