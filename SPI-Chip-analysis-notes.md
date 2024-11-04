@@ -23,6 +23,8 @@ Run `strings` on the file to see if it has stuff
 
 Use scp from the lab computer (not the pi) to pull the file
 
+On WSL: `binwalk -eM [.bin file]`
+
 ## Debugging
 
 Using a logic analyzer (wireshark but for voltage)
