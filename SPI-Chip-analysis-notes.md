@@ -19,6 +19,10 @@ Start logic capture first:
 `spiread -l [length in bytes] -o [name, default output.bin]`
  - Don't play with the speed, the default is fine
 
+Run `strings` on the file to see if it has stuff
+
+Use scp from the lab computer (not the pi) to pull the file
+
 ## Debugging
 
 Using a logic analyzer (wireshark but for voltage)
