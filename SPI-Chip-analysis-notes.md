@@ -35,6 +35,8 @@ Using a logic analyzer (wireshark but for voltage)
    - Only interprets data while clock is high 
    - There are some cases while data should be interpreted while clock is low, this will be on the data sheet, search for CPOL to check for this
 
+If you are having problems with the default settings, go to the data sheet and think about changing some stuff
+
 ### Logic
 
  - You can use this tool to reverse engineer the pinout
